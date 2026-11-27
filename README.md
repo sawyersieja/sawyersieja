@@ -2,7 +2,7 @@
 
 I’m a software engineer with interests in full-stack development, cybersecurity, networking, and applied AI.
 
-* 🤖 **Software Engineer**, Quantum eMotion (*Sept 2026 – Present*)
+* 💻 **Software Engineer**, Quantum eMotion (*Sept 2026 – Present*)
 * 🛜 **Internship**, MACH Networks (*February – May 2026*)
 * 🎓 **B.S. in Software Engineering**, California State University San Marcos (*May 2026*)
 * 🤖 **X-ray AI Chatbot Capstone**, Creative Electron (*Aug 2025 - May 2026*)
