@@ -3,6 +3,7 @@
 I’m a software engineer with interests in full-stack development, cybersecurity, networking, and applied AI.
 
 
+
 💻 **Software Engineer**, Quantum eMotion (*Sept 2026 – Present*)
 
 🛜 **Internship**, MACH Networks (*February – May 2026*)
